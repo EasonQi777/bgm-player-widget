@@ -1,0 +1,25 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: "DM Sans", sans-serif;
+	background: #0a0a0f;
+}
+
+.page {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+.demo-hint {
+	color: rgba(255, 255, 255, 0.35);
+	font-size: 0.875rem;
+}
+
+/* All bgm-player widget styles live inside the <bgm-player> shadow root (see script.js) */

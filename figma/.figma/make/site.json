@@ -1,0 +1,10 @@
+{
+  "description": "Interactive CD player widget that plays music and features realistic rotating animation for an engaging audio experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

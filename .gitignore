@@ -1,0 +1,6 @@
+# Commercial/unlicensed audio — keep local only, see CD_PLAYER_IMPROVEMENTS.md
+data/music/*
+!data/music/.gitkeep
+
+# Local Claude Code permission cache, not shared config
+.claude/settings.local.json

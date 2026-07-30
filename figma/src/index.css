@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@keyframes spin-disc {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50%       { opacity: 1;   transform: scale(1.06); }
+}
+
+@keyframes equalizer-1 {
+  0%, 100% { height: 6px; }
+  50%       { height: 20px; }
+}
+@keyframes equalizer-2 {
+  0%, 100% { height: 14px; }
+  33%       { height: 6px; }
+  66%       { height: 22px; }
+}
+@keyframes equalizer-3 {
+  0%, 100% { height: 20px; }
+  50%       { height: 8px; }
+}
+@keyframes equalizer-4 {
+  0%, 100% { height: 10px; }
+  40%       { height: 24px; }
+  70%       { height: 6px; }
+}
+
+.disc-spinning {
+  animation: spin-disc 3s linear infinite;
+}
+.disc-paused {
+  animation: spin-disc 3s linear infinite;
+  animation-play-state: paused;
+}
+.glow-pulse {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.eq-bar-1 { animation: equalizer-1 0.8s ease-in-out infinite; }
+.eq-bar-2 { animation: equalizer-2 0.6s ease-in-out infinite 0.1s; }
+.eq-bar-3 { animation: equalizer-3 0.9s ease-in-out infinite 0.2s; }
+.eq-bar-4 { animation: equalizer-4 0.7s ease-in-out infinite 0.05s; }
