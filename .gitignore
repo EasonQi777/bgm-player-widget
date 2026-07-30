@@ -1,4 +1,4 @@
-# Commercial/unlicensed audio — keep local only, see CD_PLAYER_IMPROVEMENTS.md
+# Commercial/unlicensed audio — keep local only
 data/music/*
 !data/music/.gitkeep
 
